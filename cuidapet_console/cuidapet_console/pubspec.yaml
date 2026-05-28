@@ -1,0 +1,5 @@
+name: cuidapet_console
+version: 1.0.0
+description: Sistema Cuidapet em Dart console sem Flutter.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
